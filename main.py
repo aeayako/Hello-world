@@ -1,10 +1,12 @@
-adjective1 = input("Enter an adjective (description): ")
-noun1 = input("Enter a noun (person, place, thing): ")
-adjective2 = input("Enter adjective that describes noun: ")
-verb1 = input("Enter what noun does ending with 'ing': ")
-adjective3 = input("Enter an adjective that describes you: ")
+username = input("Please enter your username: ")
 
-print(f"Today I went a {adjective1} zoo.")
-print(f"In an exhibit, I saw a {noun1}")
-print(f"{noun1} was {adjective2} and {verb1}")
-print(f"I was {adjective3}")
+len = len(username)
+
+if len > 12:
+    print("Your username can not contain more than 12 characters!")
+elif username.find(" ") > 1:
+    print("Your username cannot contain spaces!")
+elif not username.isalpha():
+    print("Your username cannot contain numbers!")
+else:
+    print(f"{username} welcome to the system!")

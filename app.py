@@ -1,0 +1,15 @@
+
+name = input("Enter your Full name: ")
+# phone_number = input("Enter your phone number: ")
+
+# result = len(name)
+# result = name.find("B")
+# result = name.rfind("o")
+# name = name.capitalize()
+# name = name.upper()
+# result = name.isdigit()
+# result = name.isalpha()
+# result = phone_number.count("-")
+# result = phone_number.replace("-", "")
+
+print (result)
